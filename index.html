@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Your Name</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Header / Navigation ===== -->
+  <header>
+    <div class="container nav">
+      <a href="#home" class="logo">YOUR<span>NAME</span></a>
+      <button class="menu-toggle" aria-label="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Frontend Developer</p>
+        <h1>안녕하세요,<br>저는 <span>당신의 이름</span>입니다.</h1>
+        <p>사용자 경험을 고민하며 깔끔한 인터페이스를 만드는 개발자입니다. 아이디어를 실제 제품으로 구현하는 것을 좋아합니다.</p>
+        <div class="btn-row">
+          <a href="#projects" class="btn btn-primary">프로젝트 보기</a>
+          <a href="#contact" class="btn btn-ghost">연락하기</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=560&q=80"
+             alt="프로필 사진" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="label">About</span>
+        <h2>소개</h2>
+      </div>
+      <div class="about-grid">
+        <p>웹 프론트엔드를 중심으로 5년간 다양한 서비스를 만들어 왔습니다. 디자인 시스템 구축부터 성능 최적화까지, 제품의 완성도를 높이는 일에 집중합니다.</p>
+        <p>협업 과정에서의 명확한 커뮤니케이션과 유지보수하기 좋은 코드를 중요하게 생각합니다.</p>
+      </div>
+
+      <!-- 기술 스택: 별도 한 줄 -->
+      <div class="skills-row">
+        <span class="label">Tech Stack</span>
+        <ul class="skills">
+          <li><span class="emoji">🟨</span> JavaScript</li>
+          <li><span class="emoji">🔷</span> TypeScript</li>
+          <li><span class="emoji">⚛️</span> React</li>
+          <li><span class="emoji">▲</span> Next.js</li>
+          <li><span class="emoji">🟢</span> Node.js</li>
+          <li><span class="emoji">🎨</span> CSS / Sass</li>
+          <li><span class="emoji">🖌️</span> Figma</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects (3 cards) ===== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <span class="label">Work</span>
+        <h2>프로젝트</h2>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="card-thumb">
+            <span class="num">01</span>
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=600&q=80"
+                 alt="커머스 플랫폼" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>커머스 플랫폼</h3>
+            <p>대규모 트래픽을 처리하는 이커머스 웹 애플리케이션의 프론트엔드를 설계하고 구현했습니다.</p>
+            <div class="card-tags"><span>Next.js</span><span>TypeScript</span></div>
+            <a href="#" class="card-link">자세히 보기 →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <span class="num">02</span>
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=600&q=80"
+                 alt="대시보드 서비스" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>대시보드 서비스</h3>
+            <p>실시간 데이터 시각화 대시보드를 개발하여 복잡한 지표를 직관적으로 전달했습니다.</p>
+            <div class="card-tags"><span>React</span><span>D3.js</span></div>
+            <a href="#" class="card-link">자세히 보기 →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <span class="num">03</span>
+            <img src="https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=600&q=80"
+                 alt="디자인 시스템" loading="lazy" />
+          </div>
+          <div class="card-body">
+            <h3>디자인 시스템</h3>
+            <p>재사용 가능한 컴포넌트 라이브러리를 구축해 팀의 개발 생산성을 크게 향상시켰습니다.</p>
+            <div class="card-tags"><span>Storybook</span><span>Sass</span></div>
+            <a href="#" class="card-link">자세히 보기 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head" style="text-align:center;">
+        <span class="label">Contact</span>
+        <h2>함께 일해요</h2>
+      </div>
+      <p>새로운 프로젝트나 협업 제안은 언제든 환영합니다. 아래 이메일로 편하게 연락해 주세요.</p>
+      <a href="mailto:test123123@gmail.com" class="email-link">test123123@gmail.com</a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      © 2026 YourName. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
